@@ -24,6 +24,7 @@ const cases = defineCollection({
     variant: z.enum(['default', 'secondary']).optional().default('default'),
     external_url: z.string().optional(),
     featured: z.boolean().optional().default(false),
+    priority: z.number().optional().default(0),
     draft: z.boolean().optional().default(false),
   }),
 });

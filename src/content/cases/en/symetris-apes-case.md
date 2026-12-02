@@ -9,7 +9,7 @@ gallery:
 gallery_styles:
   - cover
 year: 2023
-tags: ["CX", "B2B", "Content Architecture", "Web Redesign"]
+tags: ["CX", "B2B", "Content Architecture", "Web Redesign", "Agile"]
 star_summary: "Complete redesign and modernization of the APES Québec website."
 contexte: "APES Québec, an association dedicated to supporting people with disabilities, wanted to modernize its aging website to better reflect its values of inclusion and accessibility. The previous site no longer met current standards in design, accessibility, and performance."
 probleme: "An outdated, low-engagement website with a confusing content structure and complex navigation"

@@ -23,6 +23,7 @@ tags:
   - "Visual Design"
   - "Animation"
   - "Development"
+  - "Agile"
 star_summary: "Turning a passion project into an accessible and engaging digital science communication product."
 contexte: "As part of an entrepreneurial venture, building the ==CAPSCIENCE== brand gave me the opportunity to approach Génome Québec and propose a pilot project in interactive science outreach."
 probleme: "How do you turn science communication content into an engaging, accessible, scalable, and easily consumable micro-experience?"

@@ -22,6 +22,7 @@ tags:
   - "Vulgarisation"
   - "Stratégie"
   - "Pédagogie"
+  - "Agile"
 star_summary: "Transformer des concepts UX complexes en formations concrètes, accessibles et activables."
 contexte: "Infopresse, référence québécoise en formation professionnelle en communication, marketing, numérique, IA et leadership, souhaitait enrichir son offre de contenus et soutenir la montée en compétence de professionnels aux profils variés."
 probleme: "Comment transmettre efficacement des connaissances UX et produit à des équipes et professionnels provenant de réalités, niveaux d’expertise et contextes organisationnels différents ?"

@@ -22,6 +22,7 @@ tags:
   - "Fitness Tech"
   - "Product"
   - "B2C"
+  - "Agile"
 star_summary: "Understanding user behaviours to optimize engagement and conversion on a connected fitness platform."
 contexte: "EGYM, a global leader in connected fitness technology, develops an ecosystem combining smart equipment, training data, and personalized digital experiences to support users in their fitness journey."
 probleme: "How can we improve user engagement and optimize conversion journeys within the digital platform?"

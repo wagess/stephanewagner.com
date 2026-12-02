@@ -15,7 +15,7 @@ gallery_styles:
   - cover                                                                            
   - cover
 year: 2026
-tags: ["UX", "UI", "Analyse produit", "Développement frontend", "Priorisation", "Accessibilité", "Transformation digitale"]
+tags: ["UX", "UI", "Analyse produit", "Développement frontend", "Priorisation", "Accessibilité", "Transformation digitale", "Agile"]
 star_summary: "Dans un contexte de conversion d'affaire, s'adapter à une forte dette technologique et un contexte de transformation digitale en croissance."
 contexte: "**La Fédération Québécoise des Municipalités** soutient les 1 100 municipalités du Québec en leur fournissant des outils essentiels, dont une nouvelle application web SaaS. Cette plateforme permet aux élus et employés municipaux d’accéder à des formations, ressources et outils de gestion financiers."
 probleme: "==Comment intégrer des bonnes pratiques UX/UI lors de la conversion d’un progiciel daté vers une application web moderne ?=="

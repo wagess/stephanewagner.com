@@ -15,7 +15,7 @@ gallery_styles:
   - null
   - null
 year: 2016
-tags: ["B2C", "Mobile", "Digital Media", "Ad Product"]
+tags: ["B2C", "Mobile", "Digital Media", "Ad Product", "Agile"]
 star_summary: "Being part of an innovative adventure in the digital media landscape."
 contexte: "La Presse+ is the free tablet edition of Québec media La Presse, recognized for the quality of its news coverage and the performance of its advertising ecosystem."
 probleme: "Providing quality journalism, freely accessible, while sustaining a viable business model based on advertising revenue."

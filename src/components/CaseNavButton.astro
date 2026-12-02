@@ -5,12 +5,12 @@ interface Props {
   direction: 'prev' | 'next';
   href: string;
   title: string;
+  hint: string;
   variant?: 'default' | 'mobile';
 }
 
-const { direction, href, title, variant = 'default' } = Astro.props;
+const { direction, href, title, hint, variant = 'default' } = Astro.props;
 const isPrev = direction === 'prev';
-const hint = isPrev ? 'Précédent' : 'Suivant';
 ---
 
 <a

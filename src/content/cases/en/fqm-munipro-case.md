@@ -15,7 +15,7 @@ gallery_styles:
   - cover
   - cover
 year: 2026
-tags: ["UX", "UI", "Product Analysis", "Frontend Development", "Prioritization", "Accessibility", "Digital Transformation"]
+tags: ["UX", "UI", "Product Analysis", "Frontend Development", "Prioritization", "Accessibility", "Digital Transformation", "Agile"]
 star_summary: "In a business conversion context, adapting to significant technical debt and a growing digital transformation environment."
 contexte: "**The Fédération Québécoise des Municipalités** supports Québec's 1,100 municipalities by providing essential tools, including a new SaaS web application. This platform allows elected officials and municipal employees to access training, resources, and financial management tools."
 probleme: "==How do you integrate UX/UI best practices when converting a legacy software system into a modern web application?=="

@@ -1,4 +1,12 @@
 ---
+import { useTranslations } from '../i18n/index';
+
+interface Props {
+  lang?: 'fr' | 'en';
+}
+
+const { lang = 'fr' } = Astro.props;
+const t = useTranslations(lang);
 ---
 
 <!-- Desktop footer -->
@@ -6,7 +14,7 @@
   <div class="footer__inner">
 
     <div class="footer__left">
-      <span class="footer__label">Fait avec amour et savoir-faire</span>
+      <span class="footer__label">{t.footer.madeWith}</span>
       <div class="footer__logos">
         <a href="https://astro.build" target="_blank" rel="noopener noreferrer" class="footer__logo" aria-label="Astro">
           <svg width="20" height="25" viewBox="0 0 85 107" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -48,6 +56,7 @@
         <a href="/the-wall" class="footer__link">The Wall</a>
         <a href="https://shop.stephanewagner.com" target="_blank" rel="noopener noreferrer" class="footer__link">Shop</a>
         <a href="https://photographie.stephanewagner.com" target="_blank" rel="noopener noreferrer" class="footer__link">Photographie</a>
+        <a href="https://www.linkedin.com/in/wagnerstephane/" target="_blank" rel="noopener noreferrer" class="footer__link">LinkedIn</a>
         <a href="https://console.upstash.com/redis/6eb5ef2a-49f6-423c-9083-9d4d9e5a81f2/data-browser?teamid=0" target="_blank" rel="noopener noreferrer" class="footer__link footer__link--dev">Upstash</a>
       </div>
     </div>

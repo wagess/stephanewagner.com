@@ -22,6 +22,7 @@ tags:
   - "Science Communication"
   - "Strategy"
   - "Pedagogy"
+  - "Agile"
 star_summary: "Turning complex UX concepts into concrete, accessible, and actionable training content."
 contexte: "Infopresse, Québec's reference for professional training in communications, marketing, digital, AI, and leadership, wanted to expand its content offering and support skill development for professionals with varied backgrounds."
 probleme: "How do you effectively transfer UX and product knowledge to teams and professionals coming from different realities, expertise levels, and organizational contexts?"

@@ -15,7 +15,7 @@ gallery_styles:
   - cover
   - cover
 year: 2018
-tags: ["B2C"]
+tags: ["B2C", "Agile"]
 star_summary: "The textbook story of an ambitious project without a strong target audience."
 contexte: "All-in-one subscription streaming platform offering e-books, audiobooks, music, movies, and games"
 probleme: ""

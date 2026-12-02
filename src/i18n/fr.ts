@@ -12,6 +12,8 @@ export const fr = {
     caseLabel: 'Étude de cas',
     viewAll: 'Voir tous les projets',
     backHome: "Retour à l'accueil",
+    previous: 'Précédent',
+    next: 'Suivant',
     sections: {
       context: 'Contexte',
       methodology: 'Méthodologie',
@@ -32,6 +34,9 @@ export const fr = {
   services: {
     pageTitle: 'Services — Concepteur Produit',
     pageDescription: 'Ma trousse de savoir-faire en design produit.',
+  },
+  footer: {
+    madeWith: 'Fait avec amour et savoir-faire',
   },
   wall: {
     label: 'The Visual Wall',

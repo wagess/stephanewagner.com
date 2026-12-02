@@ -14,6 +14,8 @@ export const en: UI = {
     caseLabel: 'Case study',
     viewAll: 'View all projects',
     backHome: 'Back to home',
+    previous: 'Previous',
+    next: 'Next',
     sections: {
       context: 'Context',
       methodology: 'Methodology',
@@ -34,6 +36,9 @@ export const en: UI = {
   services: {
     pageTitle: 'Services — Product Designer',
     pageDescription: 'My product design toolkit.',
+  },
+  footer: {
+    madeWith: 'Made with love and craft',
   },
   wall: {
     label: 'The Visual Wall',

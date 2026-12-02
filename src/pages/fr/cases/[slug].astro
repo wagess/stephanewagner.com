@@ -1,5 +1,5 @@
 ---
-import { getCollection } from "astro:content";
+import { getCollection, getEntry } from "astro:content";
 import Layout from '../../../layouts/Layout.astro';
 import Footer from '../../../components/Footer.astro';
 import VennDiagram from '../../../components/VennDiagram.astro';
@@ -29,6 +29,7 @@ const { title, cover, banner_image, gallery, gallery_styles, year, tags, star_su
 
 const lang = 'fr';
 const t = useTranslations(lang);
+const home = await getEntry('home', lang);
 
 const md = (str: string) => str
   ?.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
@@ -194,22 +195,28 @@ const md = (str: string) => str
       <div class="case-nav__slot case-nav__slot--prev">
         {prevCase && (
           <>
-            <CaseNavButton direction="prev" href={`/${lang}/cases/${prevCase.id.replace(/^fr\//, '').replace(/\.md$/, '')}`} title={prevCase.data.title} />
-            <CaseNavButton direction="prev" href={`/${lang}/cases/${prevCase.id.replace(/^fr\//, '').replace(/\.md$/, '')}`} title={prevCase.data.title} variant="mobile" />
+            <CaseNavButton direction="prev" href={`/${lang}/cases/${prevCase.id.replace(/^fr\//, '').replace(/\.md$/, '')}`} title={prevCase.data.title} hint={t.cases.previous} />
+            <CaseNavButton direction="prev" href={`/${lang}/cases/${prevCase.id.replace(/^fr\//, '').replace(/\.md$/, '')}`} title={prevCase.data.title} hint={t.cases.previous} variant="mobile" />
           </>
         )}
       </div>
       <div class="case-nav__slot case-nav__slot--next">
         {nextCase && (
           <>
-            <CaseNavButton direction="next" href={`/${lang}/cases/${nextCase.id.replace(/^fr\//, '').replace(/\.md$/, '')}`} title={nextCase.data.title} />
-            <CaseNavButton direction="next" href={`/${lang}/cases/${nextCase.id.replace(/^fr\//, '').replace(/\.md$/, '')}`} title={nextCase.data.title} variant="mobile" />
+            <CaseNavButton direction="next" href={`/${lang}/cases/${nextCase.id.replace(/^fr\//, '').replace(/\.md$/, '')}`} title={nextCase.data.title} hint={t.cases.next} />
+            <CaseNavButton direction="next" href={`/${lang}/cases/${nextCase.id.replace(/^fr\//, '').replace(/\.md$/, '')}`} title={nextCase.data.title} hint={t.cases.next} variant="mobile" />
           </>
         )}
       </div>
     </nav>
 
-    <VennDiagram />
+    <VennDiagram
+      label={home.data.venn_label}
+      title={home.data.venn_title}
+      circles={home.data.venn_circles}
+      center={home.data.venn_center}
+      caption={home.data.venn_caption}
+    />
     <Footer />
   </main>
 </Layout>

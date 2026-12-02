@@ -1,5 +1,6 @@
 ---
 featured: true
+priority: 1
 draft: false
 title: "Making health insurance intuitive and intelligent"
 cover: "/cases/koios/dialogue.webp"
@@ -15,7 +16,7 @@ gallery_styles:
   - cover
   - cover
 year: 2019
-tags: ["AI", "Conversational AI", "Insurance", "B2B", "B2C"]
+tags: ["AI", "Conversational AI", "Insurance", "B2B", "B2C", "Agile"]
 star_summary: "Doing conversational AI before it became mainstream."
 contexte: "Koios Intelligence's mission is to strengthen the insurance, financial services, and technology sectors through a new generation of intelligent, personalized AI platforms."
 probleme: "Supporting the startup in its journey. Laying the groundwork for a visual language across a product, a service, and ultimately... ==a brand==."

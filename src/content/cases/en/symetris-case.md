@@ -10,7 +10,7 @@ gallery:
   - "/cases/symetris/gallery-3.webp"
   - "/cases/symetris/gallery-4.webp"
 year: 2024
-tags: ["CX", "UX"]
+tags: ["CX", "UX", "Leadership", "Agile"]
 star_summary: "Acting as an internal strategic advisor to reposition the agency's UX approach."
 contexte: "Symetris needed to enhance its client approach with a vision more oriented toward design thinking and user-centred needs."
 probleme: "Adapting to a heavily technology-driven environment with less focus on product design methodology."

@@ -23,6 +23,7 @@ tags:
   - "Visual design"
   - "Animation"
   - "Développement"
+  - "Agile"
 star_summary: "Transformer un sujet passion en produit numérique de vulgarisation scientifique accessible et engageant."
 contexte: "Dans le cadre d’un projet entrepreneurial, la création de la marque ==CAPSCIENCE== m’a permis d’approcher Génome Québec afin de proposer un projet pilote de vulgarisation scientifique interactive."
 probleme: "Comment transformer un contenu de vulgarisation scientifique en une micro-expérience engageante, accessible, scalable et facilement consommable ?"

@@ -15,7 +15,7 @@ gallery_styles:
   - cover
   - cover
 year: 2018
-tags: ["B2C"]
+tags: ["B2C", "Agile"]
 star_summary: "C'est l'histoire stéréotype d'un projet ambitieux sans cible forte."
 contexte: "plateforme de streaming par abonnement tout-en-un proposant des livres numériques, des livres audio, de la musique, des films et des jeux"
 probleme: ""

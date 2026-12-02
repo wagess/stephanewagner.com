@@ -9,7 +9,7 @@ gallery:
 gallery_styles:                                                                                
   - cover              
 year: 2023
-tags: ["CX", "B2B", "Architecture de contenu", "Refonte web"]
+tags: ["CX", "B2B", "Architecture de contenu", "Refonte web", "Agile"]
 star_summary: "Refonte et modernisation complète du site web d'APES Québec."
 contexte: "APES Québec, une association dédiée à l'accompagnement des personnes en situation de handicap, souhaitait moderniser son site web vieillissant pour mieux refléter ses valeurs d'inclusion et d'accessibilité. Le site précédent ne répondait plus aux standards actuels en matière de design, d'accessibilité et de performance."
 probleme: "Site web obsolète et peu engageant avec une structure de contenu confuse et une navigation complexe"

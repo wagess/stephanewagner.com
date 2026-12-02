@@ -15,7 +15,7 @@ gallery_styles:
   - null
   - null
 year: 2016
-tags: ["B2C", "Mobile", "Médias numériques", "Produit publicitaire"]
+tags: ["B2C", "Mobile", "Médias numériques", "Produit publicitaire", "Agile"]
 star_summary: "Participer à une aventure innovante dans le marché des médias numériques."
 contexte: "La Presse+ est l’édition numérique gratuite sur tablette du média québécois La Presse, reconnue pour la qualité de sa couverture de l’actualité et la performance de son écosystème publicitaire."
 probleme: "Proposer une information de qualité, accessible gratuitement, tout en assurant un modèle économique viable basé sur les revenus publicitaires."
